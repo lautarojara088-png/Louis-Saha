@@ -1,0 +1,64 @@
+*{
+    font-family: Arial, Helvertica, sans-serif;
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: rgb(138, 2, 2);
+    color: rgb(255, 255, 255);
+    padding: 25px;
+
+    /* ACTIVIDADES FLEXBOX: Convierte al header en un contenido flex */
+    display: flex;
+
+    /* CENTRADO VERTICAL: Alinea la imagen, el tituto y el menu al centro verticalmente */
+    align-items: center;
+
+    /* DISTRIBUCIÓN HORIZONTAL: Separa los elementos dejando el mismo espacio entre ellos */
+    justify-content: space-between;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+/* MENU DE NAVEGACION con Flexbox*/
+#barra-navegacion {
+    list-style: none; /* Quitamos estilo de puntitos de viñetas */
+    display: flex; /* Los elementos de la lista se ponen uno al lado del otro*/
+    gap: 20px; /* Espaciado entre cada item del menu*/
+}
+
+.texto-lista {
+    color: #ffffff;
+    text-decoration: none; /* Quitamos el subrayado que viene por defecto en listas */
+    font-weight: bold; /* Agrega negrita */
+    transition: color 0.3s; /* Tiempo que tarda en aplicarse estilos de hover */
+}
+
+.texto-lista:hover { /* Mover sirve para aplicar estilos cueando el cursor pasa por encima */ 
+    color: #00d4ff; /* Efecto celeste al pasar el mouse */
+    font-size: 17px; /* Efecto de letra mas grande al pasar el mouse */
+}
+
+main {
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+section{
+    background-color: rgb(138, 2, 2);
+}
+
+#galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.imagen.galeria {
+    width: 75%;
+}
